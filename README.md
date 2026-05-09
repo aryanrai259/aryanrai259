@@ -128,9 +128,8 @@ I am particularly interested in:
 
 # Competitive Programming & Coding Profiles
 
-* LeetCode: Add Link
-* Codeforces: Add Link
-* LinkedIn: Add Link
+* LeetCode: [(https://leetcode.com/u/aryanrai351/)](Profile)
+* takeUforward: [https://takeuforward.org/profile/aryanrai351](Profile)
 
 ---
 
