@@ -147,7 +147,7 @@ I am particularly interested in:
 # Contact
 
 * Email: [aryanrai351@gmail.com](mailto:aryanrai351@gmail.com)
-* LinkedIn: Add Link
+* LinkedIn: [https://www.linkedin.com/in/aryanrai351/](https://www.linkedin.com/in/aryanrai351/)
 
 ---
 
