@@ -83,16 +83,17 @@ I enjoy building projects that combine:
 
 ---
 
-# Featured Projects
-
-| Project                                 | Description                                                                             | Tech                         |
-| --------------------------------------- | --------------------------------------------------------------------------------------- | ---------------------------- |
-| LLVM Code Generation System             | Experimental LLVM-based code generation and systems-oriented tooling project.           | LLVM, Python                 |
-| Intelligent Sales Assistant             | AI-powered sales analytics assistant using Snowflake Cortex and Streamlit.              | Snowflake, Streamlit, Cortex |
-| Multi-Agent LLM System                  | Agent-based query routing architecture with verifier workflows and orchestration logic. | LlamaIndex, Groq, FastAPI    |
-| Sales Forecasting System                | Forecasting pipeline using statistical and ML models for retail sales prediction.       | ARIMA, XGBoost, Pandas       |
-| Cardiopulmonary Sound Diagnostic System | ML-based diagnostic system for cardiopulmonary sound classification and analysis.       | Python, ML                   |
-| Smart Stethoscope                       | Hardware + software integration project for medical sound acquisition and analysis.     | Arduino, Python              |
+| Project | Description | Tech |
+|---|---|---|
+| SecureInteli AI-SOC Contribution | Contributed to AI-enabled SOC automation workflows and backend AI system development during internship collaboration. | Python, FastAPI, AI Systems |
+| GeoServe AI Workflow Exploration | Worked on AI workflow experimentation involving Snowflake Cortex, backend orchestration, routing systems, and enterprise AI integrations during internship exposure at GeoServe. | Snowflake, Cortex, FastAPI |
+| Intelligent Sales Assistant | AI-powered sales analytics assistant using Snowflake Cortex and Streamlit. | Snowflake, Streamlit, Cortex |
+| Multi-Agent LLM System | Agent-based query routing architecture with verifier workflows and orchestration logic. | LangChain, Groq, FastAPI |
+| LLVM IR Mutation & Testing Framework | Experimental workflow for LLVM IR mutation, automated testing, and compiler behavior analysis using LLM-guided approaches. | LLVM, Python |
+| Layout Generation System | Worked on structured layout generation and rendering workflows focused on automated arrangement and UI organization logic. | Python, CSS |
+| Sales Forecasting System | Forecasting pipeline using statistical and ML models for retail sales prediction. | ARIMA, XGBoost, Pandas |
+| Cardiopulmonary Sound Diagnostic System | ML-based diagnostic system for cardiopulmonary sound classification and analysis. | Python, ML |
+| Smart Stethoscope | Hardware + software integration project for medical sound acquisition and analysis. | Arduino, Python |
 
 ---
 
